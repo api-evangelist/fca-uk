@@ -85,14 +85,14 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Fca Uk Authentication](https://apis.io/security/fca-uk/fca-uk-authentication/)
-- [Fca Uk Domain Security](https://apis.io/security/fca-uk/fca-uk-domain-security/)
+- [Financial Conduct Authority Authentication](https://apis.io/security/fca-uk/fca-uk-authentication/)
+- [Financial Conduct Authority Domain Security](https://apis.io/security/fca-uk/fca-uk-domain-security/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Fca Uk Rate Limits](https://apis.io/rate-limits/fca-uk/fca-uk-rate-limits/)
+- [Financial Conduct Authority Rate Limits](https://apis.io/rate-limits/fca-uk/fca-uk-rate-limits/)
 
 ## Where to find this API
 
@@ -110,18 +110,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 29.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 30.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 44.7 |
+| Access clarity | 51.1 |
 
-**Agent readiness 16.2** — agent-aware
+**Agent readiness 7.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -129,7 +129,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | served (partial credit) |
+| Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
@@ -142,8 +142,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | yes |
+| Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 23.1** — Securities & Market Data
 
